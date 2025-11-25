@@ -1,0 +1,58 @@
+======================================================================
+COMPREHENSIVE CHATTERBOX TTS BENCHMARK REPORT
+======================================================================
+
+Timestamp: 2025-11-25T07:44:25.578571
+
+SYSTEM CONFIGURATION
+----------------------------------------------------------------------
+cuda_available: True
+cpu_count: 8
+ram_total_gb: 30.99840545654297
+gpu_name: NVIDIA A10G
+gpu_memory_gb: 22.0582275390625
+cuda_version: 12.1
+pytorch_version: 2.5.1+cu121
+
+STARTUP OVERHEAD ANALYSIS
+----------------------------------------------------------------------
+Model Load Time:         10.31s
+Warmup Time:             19.77s
+Total Startup Overhead:  30.08s
+
+DETAILED TEST RESULTS
+======================================================================
+
+Test: SINGLE_CLONE_1100W
+Text: 1107 words (6232 chars)
+Parameters: {'audio_prompt_path': 'docs/voice_clone_ref.wav'}
+----------------------------------------------------------------------
+
+1. Time-To-First-Audio (TTFA)
+   Average:  319.523s
+   Range:    315.656s - 323.980s
+
+2. Total Inference Time
+   Average:  319.523s ±3.424s
+
+3. Real-Time Factor (RTF)
+   Average:  0.730x
+   Range:    0.728x - 0.731x
+   Status:   ✓ Faster than realtime
+
+4. Audio Generation Rate
+   1.371 seconds of audio per second
+
+5. Resource Utilization
+   CPU:         13.5% avg (peak: 100.0%)
+   GPU Memory:  3.65GB avg (peak: 4.34GB)
+   RAM:         11.4%
+
+6. Audio Quality/Stability
+   Status:      Issues detected
+   Clipping:    0.01%
+   Max Silence: 1642ms
+   RMS Level:   0.1394
+
+======================================================================
+

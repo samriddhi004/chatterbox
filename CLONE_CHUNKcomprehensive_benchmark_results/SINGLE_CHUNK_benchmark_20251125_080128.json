@@ -1,0 +1,50 @@
+{
+  "timestamp": "2025-11-25T07:44:25.578571",
+  "system_info": {
+    "cuda_available": true,
+    "cpu_count": 8,
+    "ram_total_gb": 30.99840545654297,
+    "gpu_name": "NVIDIA A10G",
+    "gpu_memory_gb": 22.0582275390625,
+    "cuda_version": "12.1",
+    "pytorch_version": "2.5.1+cu121"
+  },
+  "startup_metrics": {
+    "model_load_time": 10.306121587753296,
+    "warmup_time": 19.771905422210693,
+    "total_startup_overhead": 30.07802700996399
+  },
+  "test_results": [
+    {
+      "test_name": "SINGLE_CLONE_1100W",
+      "text_length_words": 1107,
+      "text_length_chars": 6232,
+      "num_runs": 3,
+      "generation_params": {
+        "audio_prompt_path": "docs/voice_clone_ref.wav"
+      },
+      "ttfa_avg": 319.52296845118207,
+      "ttfa_min": 315.65577006340027,
+      "ttfa_max": 323.9804058074951,
+      "inference_time_avg": 319.52296845118207,
+      "inference_time_std": 3.4240499020842807,
+      "rtf_avg": 0.7295438211263224,
+      "rtf_min": 0.7275880475374936,
+      "rtf_max": 0.7307523151759429,
+      "audio_seconds_per_second_avg": 1.3707246029816567,
+      "audio_duration_avg": 437.9866666666667,
+      "cpu_avg": 13.498251333107854,
+      "cpu_max": 100.0,
+      "gpu_util_avg": 0,
+      "gpu_util_max": 0,
+      "gpu_memory_avg_gb": 3.653388363788094,
+      "gpu_memory_max_gb": 4.335817337036133,
+      "ram_util_avg": 11.374214943423247,
+      "clipping_avg": 0.012247939260945346,
+      "max_silence_ms": 1641.7083333333333,
+      "has_audio_issues": true,
+      "rms_level_avg": 0.13936223089694977,
+      "audio_file": "CLONE_CHUNKcomprehensive_benchmark_results/SINGLE_CLONE_1100W.wav"
+    }
+  ]
+}
